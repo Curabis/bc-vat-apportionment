@@ -16,8 +16,16 @@
   "enableUICop": true,
   "enablePerTenantExtensionCop": true,
   "customCodeCops": [
-    "https://github.com/StefanMaron/BusinessCentral.LinterCop/releases/download/v0.40.1/BusinessCentral.LinterCop.dll"
+    ".alcops/ALCops.ApplicationCop.dll",
+    ".alcops/ALCops.DocumentationCop.dll",
+    ".alcops/ALCops.FormattingCop.dll",
+    ".alcops/ALCops.LinterCop.dll",
+    ".alcops/ALCops.PlatformCop.dll",
+    ".alcops/ALCops.TestAutomationCop.dll",
+    ".alcops/ALCops.Common.dll"
   ],
   "enableCodeAnalyzersOnTestApps": true,
-  "failOn": "warning"
+  "failOn": "warning",
+  "enableAppSourceCop": false,
+  "rulesetFile": "curabis.ruleset.json"
 }
