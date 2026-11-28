@@ -1,0 +1,11 @@
+{
+  "name": "CURABIS",
+  "description": "The repo's one ruleset, used by VS Code (al.ruleSetPath) and AL-Go (rulesetFile). Severity changes go here, each with a justification.",
+  "rules": [
+    {
+      "id": "PC0025",
+      "action": "Warning",
+      "justification": "Changing ODataKeyFields on a published API page breaks the integrations that call it. Existing pages keep their key until a new API version keyed on SystemId replaces them; failOn still stops a new page keyed on a business field."
+    }
+  ]
+}
